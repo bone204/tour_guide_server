@@ -12,7 +12,7 @@ class UserController{
         if (!email || !password) return res.status(400).json({ message: 'Vui lòng nhập đầy đủ thông tin' });
   
         const existUser = await UserService.findByEmail(email);
-        if (existUser) return res.status(400).json({ message: 'Email đã tồn tại' });
+        if (existUser) return res.status(400).json({ message: 'Email đã tồn tạiiiiiii' });
   
         const user = await UserService.createUser({ email, password, name });
         return res.status(201).json({ user: { id: user.id, email: user.email } });
